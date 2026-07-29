@@ -67,9 +67,8 @@ OLA-Ride-Booking-Analytics
 │
 ├── SQL/
 │   ├── 01_schema.sql
-│   ├── 02_data_cleaning.sql
-│   ├── 03_business_queries.sql
-│   └── 04_advanced_queries.sql
+│   ├── 02_business_queries.sql
+│   └── 03_advanced_queries.sql
 │
 ├── Dashboard/
 │   ├── OLA_Ride_Booking_Analytics.pbix
@@ -251,4 +250,3 @@ GitHub: https://github.com/Karthik15-cyber
 
 ---
 
-⭐ If you found this project useful, consider giving it a star.
