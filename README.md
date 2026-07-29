@@ -102,7 +102,7 @@ Provides an overview of:
 - Booking Success Rate
 - Booking Trends
 
-![Overview](Images/overview.png)
+![Overview](Images/overall.png)
 
 ---
 
@@ -115,7 +115,7 @@ Analyses:
 - Revenue Trends
 - Average Booking Value
 
-![Revenue](github.com/Karthik15-cyber/OLA-Ride-Booking-Analytics/blob/main/Images/overall.png)
+![Revenue](Images/revenue_analysis.png)
 
 ---
 
